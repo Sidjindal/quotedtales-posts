@@ -14,3 +14,4 @@
 - 2027-01-01 08:34 IST | Good morning. You don't need a whole new you this year. Just be a little kinder to the one who got you here.
 - 2027-01-01 13:34 IST | Resolution tha: pehle message nahi karna. Aadha din bhi nahi hua, aur maine "Hi" bhej diya. Ab reply karo, izzat ka sawaal hai.
 - 2027-01-01 18:34 IST | Din kitna bhi thaka de, tum poochte ho 'khana khaya?' aur lagta hai duniya mein koi toh hai jo mera hai.
+- 2027-01-01 20:34 IST | We live in different cities now, with long days and late replies. Still, one "you up?" from you and I feel close to home again.
