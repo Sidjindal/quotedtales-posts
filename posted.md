@@ -11,3 +11,4 @@
 - 2026-12-31 13:34 IST | Maine socha tha reply late dunga, thoda attitude dikhaunga. Tumhara message aaya, do second mein seen ho gaya.
 - 2026-12-31 18:34 IST | Naya saal aaye ya purana jaaye, meri bas ek chhoti si wish hai: har saal ke aakhri din, tum mere saath ho.
 - 2026-12-31 20:34 IST | Before the year ends, think of the ones who stayed on your worst days. Tell them tonight. They may not know how much it meant.
+- 2027-01-01 08:34 IST | Good morning. You don't need a whole new you this year. Just be a little kinder to the one who got you here.
