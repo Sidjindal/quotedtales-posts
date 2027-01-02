@@ -16,3 +16,4 @@
 - 2027-01-01 18:34 IST | Din kitna bhi thaka de, tum poochte ho 'khana khaya?' aur lagta hai duniya mein koi toh hai jo mera hai.
 - 2027-01-01 20:34 IST | We live in different cities now, with long days and late replies. Still, one "you up?" from you and I feel close to home again.
 - 2027-01-02 08:34 IST | Good morning. Go easy today. You don't need to fix your whole life before breakfast.
+- 2027-01-02 13:34 IST | Mujhe tumse baat nahi karni. Bas yahi batane ke liye teen baar call kiya hai. Ab uthao na.
